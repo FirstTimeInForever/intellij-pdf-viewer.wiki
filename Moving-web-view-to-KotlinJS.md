@@ -12,3 +12,5 @@ In summary:
 * `web-view` is split into two modules:
     - `bootstrap` (initial setups for the PDF.js)
     - `viewer` (actual viewer logic)
+
+You can check the `kotlinjs-migrate` branch if you are interested.
