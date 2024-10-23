@@ -7,7 +7,7 @@ For the browser,
 * Start a recording
 * Reproduce the performance issue
 * Stop the recording
-* Click 'save profile' - at least in theory, because for me this button does not work at the moment
+* Click 'save profile'
 
 For the backend, with a jvm profiler:
 * Install VisualVM using your package manager or go to https://visualvm.github.io/
